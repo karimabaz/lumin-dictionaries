@@ -137,6 +137,10 @@ The kids' dictionary is still growing: new example sentences are being written f
 
 <br>
 
+## About Lumin Literacy
+
+These dictionaries come from [Lumin Literacy](https://luminliteracy.com), a family of free reading apps for kids and adults: **Lumin Reader** for the great books, **Lumin Vocab** for building your vocabulary, **Lumin Lookup** for the word you meant, and **Lumin Coach** for close reading and clear thinking. They are free, with no ads, and made to help people become well-read, well-spoken, well-informed and well-written.
+
 ## Ownership
 
 Lumin Dictionaries are owned by **B7 Collective LLC**, the company behind [Lumin Literacy](https://luminliteracy.com), and released to everyone under the licenses above. The parts that come from Wiktionary, Open English WordNet, Tatoeba, the CMU Pronouncing Dictionary, wordfreq and the Moby Thesaurus still belong to their contributors and keep their own licenses, as listed in [CREDITS.md](CREDITS.md).
