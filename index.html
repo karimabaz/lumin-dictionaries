@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumin Dictionaries: two free English dictionaries, one made for kids</title>
+<meta name="description" content="Two free, open English dictionaries: a full dictionary of 226,000 entries and a kids' dictionary of 30,838 words with plain meanings. CC BY-SA 4.0.">
+<meta name="theme-color" content="#7a1f24">
+<meta property="og:title" content="Lumin Dictionaries">
+<meta property="og:description" content="Two free English dictionaries. One for everyone, one made for kids.">
+<meta property="og:image" content="https://karimabaz.github.io/lumin-dictionaries/site/img/social.png">
+<link rel="icon" href="site/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="site/img/apple-touch-icon.png">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<header class="hero">
+  <img class="seal" src="site/img/seal-256.webp" width="128" height="128" alt="">
+  <p class="eyebrow">Open data &middot; CC BY-SA 4.0</p>
+  <h1>Lumin Dictionaries</h1>
+  <p class="lede">Two free English dictionaries.<br><em>One for everyone, one made for kids.</em></p>
+  <div class="rule" aria-hidden="true"><span></span></div>
+</header>
+
+<main>
+  <section class="lookup" aria-labelledby="look-title">
+    <h2 id="look-title" class="visually-hidden">Look up a word</h2>
+    <div class="tabs" role="tablist" aria-label="Which dictionary">
+      <button role="tab" id="tab-kids" aria-selected="true" data-dict="kids">Kids&rsquo; dictionary</button>
+      <button role="tab" id="tab-full" aria-selected="false" data-dict="full">Full dictionary</button>
+    </div>
+    <form id="form" class="search" role="search" autocomplete="off">
+      <label for="q" class="visually-hidden">Word</label>
+      <input id="q" name="q" type="search" placeholder="Look up a word" spellcheck="false" autocapitalize="none" enterkeyhint="search">
+      <button type="submit">Look up</button>
+    </form>
+    <p class="hint" id="hint">Try <a href="#lantern" data-try="lantern">lantern</a>, <a href="#brave" data-try="brave">brave</a>, <a href="#orchard" data-try="orchard">orchard</a> or <a href="#comet" data-try="comet">comet</a>. <button type="button" class="link" id="surprise">Surprise me</button></p>
+    <article id="result" class="entry" aria-live="polite"></article>
+  </section>
+
+  <section class="pair" aria-label="The two dictionaries">
+    <div class="card">
+      <h2>The kids&rsquo; dictionary</h2>
+      <p class="big"><span id="k-words">30,838</span> words</p>
+      <p>Plain meanings, at most three per part of speech, and example sentences written for young readers. Every word was chosen on purpose from the books, word lists and lessons children actually meet, then checked the way published children&rsquo;s dictionaries are checked.</p>
+      <ul class="facts">
+        <li><b id="k-meanings">65,735</b> meanings</li>
+        <li><b id="k-ex">5,410</b> example sentences, more coming</li>
+        <li>American and British pronunciation, plus an easy sounds-like spelling</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>The full dictionary</h2>
+      <p class="big"><span id="f-words">226,000</span> entries</p>
+      <p>Everything Lumin Lookup knows: meanings in plain words with the original wording kept, examples, quotations, word origins, synonyms and opposites, rhymes, and notes on words people mix up.</p>
+      <ul class="facts">
+        <li><b id="f-meanings">415,121</b> meanings</li>
+        <li><b id="f-ex">127,537</b> example sentences</li>
+        <li><b id="f-xr">284,880</b> spellings and forms that point to the right entry</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="why">
+    <h2>Why it&rsquo;s free</h2>
+    <p>Good dictionary data shouldn&rsquo;t sit behind a license fee. A child learning to read, a teacher building a word game, a developer making a reading app: they all deserve a dictionary they can use, study and improve. So these are open, under the same Creative Commons license as Wikipedia.</p>
+    <p class="sign">Karim Baz</p>
+  </section>
+
+  <section class="use">
+    <h2>Use it</h2>
+    <div class="grid">
+      <div>
+        <h3>Download</h3>
+        <ul class="downloads">
+          <li><a href="https://github.com/karimabaz/lumin-dictionaries/raw/main/data/kids/kids.tsv">Kids&rsquo; dictionary, table</a> <span>TSV, 5 MB</span></li>
+          <li><a href="https://github.com/karimabaz/lumin-dictionaries/raw/main/data/kids/kids.jsonl">Kids&rsquo; dictionary, full detail</a> <span>JSON Lines, 8 MB</span></li>
+          <li><a href="https://github.com/karimabaz/lumin-dictionaries/raw/main/data/full/simple.tsv.gz">Full dictionary, one meaning per word</a> <span>TSV, 8 MB</span></li>
+          <li><a href="https://github.com/karimabaz/lumin-dictionaries/tree/main/data/full">Full dictionary, full detail</a> <span>27 files, A to Z</span></li>
+        </ul>
+        <p class="small">Every field is explained in <a href="https://github.com/karimabaz/lumin-dictionaries/blob/main/SCHEMA.md">the data guide</a>.</p>
+      </div>
+      <div>
+        <h3>Read it in Python</h3>
+<pre><code>import gzip, json
+
+with gzip.open("data/full/l.jsonl.gz", "rt") as f:
+    for line in f:
+        entry = json.loads(line)
+        if entry["w"] == "lantern":
+            print(entry["p"][0]["s"][0]["d"])</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="credits">
+    <h2>Built on generous work</h2>
+    <p>From <a href="https://en.wiktionary.org">Wiktionary</a> and its contributors, <a href="https://en-word.net">Open English WordNet</a>, <a href="https://tatoeba.org">Tatoeba</a>, the <a href="https://github.com/cmusphinx/cmudict">CMU Pronouncing Dictionary</a>, <a href="https://github.com/rspeer/wordfreq">wordfreq</a> and the Moby Thesaurus, then shaped by hand for <a href="https://luminliteracy.com">Lumin Literacy</a>. Some example sentences and notes were written with AI help and reviewed. <a href="https://github.com/karimabaz/lumin-dictionaries/blob/main/CREDITS.md">Full credits</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <p><a href="https://github.com/karimabaz/lumin-dictionaries">GitHub</a> &middot; <a href="https://github.com/karimabaz/lumin-dictionaries/issues">Report a mistake</a> &middot; Data: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> &middot; Made for <a href="https://luminliteracy.com">Lumin Literacy</a></p>
+</footer>
+<script src="site/app.js" type="module"></script>
+</body>
+</html>

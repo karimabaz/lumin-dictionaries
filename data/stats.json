@@ -1,0 +1,61 @@
+{
+  "full": {
+    "entries": 226000,
+    "cross_references": 284880,
+    "meanings": 415121,
+    "examples": 127537,
+    "letters": {
+      "a": 25918,
+      "b": 36082,
+      "c": 46284,
+      "d": 26855,
+      "e": 15409,
+      "f": 23479,
+      "g": 21643,
+      "h": 21870,
+      "i": 13409,
+      "j": 5112,
+      "k": 7663,
+      "l": 18948,
+      "m": 27853,
+      "n": 12482,
+      "o": 11759,
+      "other": 3088,
+      "p": 39855,
+      "q": 2571,
+      "r": 23677,
+      "s": 60566,
+      "t": 30174,
+      "u": 8095,
+      "v": 6404,
+      "w": 16709,
+      "x": 556,
+      "y": 2664,
+      "z": 1755
+    },
+    "parts_of_speech": {
+      "noun": 157410,
+      "adjective": 36384,
+      "verb": 28905,
+      "proper noun": 9954,
+      "adverb": 6841,
+      "phrase": 5206,
+      "interjection": 2114,
+      "prefix": 1690,
+      "suffix": 1140,
+      "preposition": 414,
+      "pronoun": 316,
+      "number": 225
+    }
+  },
+  "kids": {
+    "words": 30838,
+    "meanings": 65735,
+    "examples": 5410,
+    "forms": 15487
+  },
+  "source": {
+    "repo": "B7Collective/lumin-lookup",
+    "data_version": "cd3b6384c3"
+  }
+}
