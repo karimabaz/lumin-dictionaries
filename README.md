@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  <img alt="License: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-7a1f24?style=flat-square">
+  <img alt="Data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-7a1f24?style=flat-square">
+  <img alt="Code: Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-7a1f24?style=flat-square">
   <img alt="226,000 entries" src="https://img.shields.io/badge/full%20dictionary-226%2C000%20entries-a77b2f?style=flat-square">
   <img alt="30,838 kids' words" src="https://img.shields.io/badge/kids'%20dictionary-30%2C838%20words-a77b2f?style=flat-square">
   <img alt="Free" src="https://img.shields.io/badge/price-free-2b211c?style=flat-square">
@@ -128,7 +129,7 @@ The data is free to use, share and build on, including in paid products, under [
 
 These dictionaries are built on the work of thousands of volunteers at [Wiktionary](https://en.wiktionary.org), [Open English WordNet](https://en-word.net) and [Tatoeba](https://tatoeba.org), and on the [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict), [wordfreq](https://github.com/rspeer/wordfreq) and the Moby Thesaurus. Some example sentences and notes were written with AI help and reviewed. Full details are in [CREDITS.md](CREDITS.md).
 
-The Lumin name, seal and logo belong to B7 Collective LLC and are not part of the data license. The Lumin apps themselves are not open source; only the dictionaries here are.
+The look-up page's code (`index.html` and `site/`) is under the [Apache License 2.0](LICENSE-CODE), so you can reuse it freely too. The Lumin name, seal and logo belong to B7 Collective LLC and are not covered by either license. The Lumin apps themselves are not open source; only the dictionaries and this page are.
 
 ## Updates
 

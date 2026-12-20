@@ -19,7 +19,7 @@ The kids' dictionary's word list and meaning choices were also made for Lumin. I
 
 ## The page
 
-The look-up page (`index.html` and `site/`) uses the Literata and Atkinson Hyperlegible fonts under the SIL Open Font License 1.1 ([LICENSES/OFL-Literata.txt](LICENSES/OFL-Literata.txt), [LICENSES/OFL-Atkinson-Hyperlegible.txt](LICENSES/OFL-Atkinson-Hyperlegible.txt)). The Lumin seal, logo and name belong to B7 Collective LLC and are not covered by the data license.
+The look-up page's code (`index.html` and `site/`) is released under the Apache License 2.0 ([LICENSE-CODE](LICENSE-CODE)). It uses the Literata and Atkinson Hyperlegible fonts under the SIL Open Font License 1.1 ([LICENSES/OFL-Literata.txt](LICENSES/OFL-Literata.txt), [LICENSES/OFL-Atkinson-Hyperlegible.txt](LICENSES/OFL-Atkinson-Hyperlegible.txt)). The Lumin seal, logo and name belong to B7 Collective LLC and are not covered by the data license.
 
 ## How to credit this data
 
