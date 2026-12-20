@@ -124,7 +124,7 @@ zcat data/full/simple.tsv.gz | grep -P "^serendipity\t"
 
 The data is free to use, share and build on, including in paid products, under [CC BY-SA 4.0](LICENSE). Two things in return:
 
-- **Give credit**, for example: *Lumin Dictionaries by Karim Baz and B7 Collective LLC, from Wiktionary, Open English WordNet, Tatoeba, the CMU Pronouncing Dictionary, wordfreq and the Moby Thesaurus. CC BY-SA 4.0.*
+- **Give credit**, for example: *Lumin Dictionaries by B7 Collective LLC, from Wiktionary, Open English WordNet, Tatoeba, the CMU Pronouncing Dictionary, wordfreq and the Moby Thesaurus. CC BY-SA 4.0.*
 - **Share alike.** If you change the data and share it, share your version under CC BY-SA 4.0 too.
 
 These dictionaries are built on the work of thousands of volunteers at [Wiktionary](https://en.wiktionary.org), [Open English WordNet](https://en-word.net) and [Tatoeba](https://tatoeba.org), and on the [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict), [wordfreq](https://github.com/rspeer/wordfreq) and the Moby Thesaurus. Some example sentences and notes were written with AI help and reviewed. Full details are in [CREDITS.md](CREDITS.md).
@@ -137,7 +137,11 @@ The kids' dictionary is still growing: new example sentences are being written f
 
 <br>
 
+## Ownership
+
+Lumin Dictionaries are owned by **B7 Collective LLC**, the company behind [Lumin Literacy](https://luminliteracy.com), and released to everyone under the licenses above. The parts that come from Wiktionary, Open English WordNet, Tatoeba, the CMU Pronouncing Dictionary, wordfreq and the Moby Thesaurus still belong to their contributors and keep their own licenses, as listed in [CREDITS.md](CREDITS.md).
+
 <p align="center">
   <img src="site/img/seal-256.webp" width="56" alt=""><br>
-  <sub>Made by <a href="https://github.com/karimabaz">Karim Baz</a> for <a href="https://luminliteracy.com">Lumin Literacy</a>. Free, for every reader.</sub>
+  <sub>&copy; 2026 B7 Collective LLC. Made by <a href="https://github.com/karimabaz">Karim Baz</a> for <a href="https://luminliteracy.com">Lumin Literacy</a>. Free, for every reader.</sub>
 </p>

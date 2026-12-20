@@ -1,5 +1,7 @@
 # Credits
 
+Lumin Dictionaries are owned by B7 Collective LLC and released under the licenses below. Material from the sources listed here belongs to its contributors and keeps its own license.
+
 These dictionaries stand on the work of thousands of volunteers and a few generous institutions. Thank you.
 
 The data in this repository is released under the **Creative Commons Attribution-ShareAlike 4.0 International** license ([LICENSE](LICENSE)). It was built by B7 Collective LLC for [Lumin Lookup](https://luminliteracy.com) from:
@@ -23,6 +25,6 @@ The look-up page's code (`index.html` and `site/`) is released under the Apache 
 
 ## How to credit this data
 
-> Lumin Dictionaries by Karim Baz and B7 Collective LLC, from Wiktionary, Open English WordNet, Tatoeba, the CMU Pronouncing Dictionary, wordfreq and the Moby Thesaurus. CC BY-SA 4.0. https://github.com/karimabaz/lumin-dictionaries
+> Lumin Dictionaries by B7 Collective LLC, from Wiktionary, Open English WordNet, Tatoeba, the CMU Pronouncing Dictionary, wordfreq and the Moby Thesaurus. CC BY-SA 4.0. https://github.com/karimabaz/lumin-dictionaries
 
 If you change the data and share it, share your version under CC BY-SA 4.0 too, and keep these credits.
